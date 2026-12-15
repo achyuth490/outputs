@@ -1,0 +1,134 @@
+{
+  "sessions": [
+    {
+      "id": "S-2841",
+      "initials": "JD",
+      "customerType": "Returning visitor",
+      "product": "Everyday Tote",
+      "price": 68,
+      "source": "Email campaign",
+      "events": [
+        {
+          "time": "10:41:08",
+          "name": "Arrived from an email campaign",
+          "detail": "Product: Everyday Tote · $68",
+          "type": "normal"
+        },
+        {
+          "time": "10:42:16",
+          "name": "Compared 3 similar products",
+          "detail": "Spent 48 seconds on delivery and returns details",
+          "type": "normal"
+        },
+        {
+          "time": "10:44:52",
+          "name": "Added tote to cart, then hesitated",
+          "detail": "Opened shipping information twice · No purchase",
+          "type": "friction"
+        },
+        {
+          "time": "10:45:20",
+          "name": "Session ended",
+          "detail": "Cart value: $68 · Recovery window: 24 hours",
+          "type": "end"
+        }
+      ],
+      "signals": [
+        "compared products",
+        "shipping details viewed twice",
+        "cart active",
+        "session ended without purchase"
+      ]
+    },
+    {
+      "id": "S-1973",
+      "initials": "MK",
+      "customerType": "New visitor",
+      "product": "Linen Weekend Shirt",
+      "price": 84,
+      "source": "Organic search",
+      "events": [
+        {
+          "time": "14:02:10",
+          "name": "Arrived from organic search",
+          "detail": "Product: Linen Weekend Shirt · $84",
+          "type": "normal"
+        },
+        {
+          "time": "14:03:02",
+          "name": "Read size and fit information",
+          "detail": "Visited size guide twice · No size selected",
+          "type": "friction"
+        },
+        {
+          "time": "14:04:11",
+          "name": "Viewed customer reviews",
+          "detail": "Looked for fit feedback · 4 reviews opened",
+          "type": "normal"
+        },
+        {
+          "time": "14:05:40",
+          "name": "Session ended",
+          "detail": "No cart created · Recovery window: 24 hours",
+          "type": "end"
+        }
+      ],
+      "signals": [
+        "size guide viewed twice",
+        "reviews opened",
+        "no size selected",
+        "session ended without cart"
+      ]
+    },
+    {
+      "id": "S-3308",
+      "initials": "AR",
+      "customerType": "Returning visitor",
+      "product": "Ceramic Pour-over Set",
+      "price": 52,
+      "source": "Direct",
+      "events": [
+        {
+          "time": "09:18:03",
+          "name": "Returned to a saved cart",
+          "detail": "Product: Ceramic Pour-over Set · $52",
+          "type": "normal"
+        },
+        {
+          "time": "09:19:27",
+          "name": "Started checkout",
+          "detail": "Entered delivery details · Cart value: $52",
+          "type": "normal"
+        },
+        {
+          "time": "09:20:01",
+          "name": "Card payment declined",
+          "detail": "Payment attempt failed · Checkout exited",
+          "type": "friction"
+        },
+        {
+          "time": "09:20:48",
+          "name": "Session ended",
+          "detail": "Cart still active · Recovery window: 24 hours",
+          "type": "end"
+        }
+      ],
+      "signals": [
+        "checkout started",
+        "card payment declined",
+        "checkout exited",
+        "cart still active"
+      ]
+    }
+  ],
+  "recoveries": [
+    {
+      "id": "R-1797319654543",
+      "sessionId": "S-2841",
+      "action": "Send a helpful delivery estimate",
+      "message": "“Still thinking it over? Your Everyday Tote is in stock. Order today to see an estimated delivery date at checkout.”",
+      "status": "approved in demo",
+      "approvedAt": "2026-12-15T07:27:34.544Z"
+    }
+  ]
+}
