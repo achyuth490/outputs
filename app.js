@@ -129,3 +129,15 @@ document.querySelector('#editAction').addEventListener('click', () => {
 })();
 
 document.querySelector('#customerRows').addEventListener('click',e=>{const b=e.target.closest('[data-session-id]');if(b)activeSessionId=b.dataset.sessionId;},true);
+
+
+// Keep profile options reachable on compact screens where the dots button is hidden.
+const profileAvatar = document.querySelector('.profile .user-avatar');
+if (profileAvatar) {
+  profileAvatar.setAttribute('role', 'button');
+  profileAvatar.setAttribute('tabindex', '0');
+  profileAvatar.setAttribute('aria-label', 'Open profile options');
+  profileAvatar.style.cursor = 'pointer';
+  profileAvatar.addEventListener('click', () => document.querySelector('.profile .dots').click());
+  profileAvatar.addEventListener('keydown', (event) => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); document.querySelector('.profile .dots').click(); } });
+}
